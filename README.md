@@ -65,3 +65,49 @@
 验收：【跑通什么测试/页面达到什么效果】
 请先复述你的理解与计划，确认后再动手。
 ```
+
+## 新手落地指南
+
+### Skill 怎么装、在哪用
+
+在项目根目录建 `.cursor/skills/` 或 `.claude/skills/`，把技能文件夹放进去即可生效，3 分钟跑起来。
+
+### Skill 不是越多越好
+
+同时挂载太多 Skill 会导致上下文膨胀、Token 消耗飙升、指令互相打架。按需启用：开发阶段只留 1–2 个工程类，写申报书时再切到写作/去 AI 味类。
+
+### 竞赛必选 ★ 与进阶了解
+
+- ★ 竞赛必选：ui-ux-pro-max-skill（解决前端一眼 AI 味）、anthropics/skills（处理文档和 PPT）、Humanizer-zh（润色申报书）
+- 进阶了解：其余高星 Skill 按项目需要再装，TDD、生产级工程、虚拟工程团队评审（gstack）对几周周期的竞赛项目偏重
+
+### 安全审查具体标准
+
+打开 SKILL.md 和里面的脚本扫一眼：凡是要求读取 `.env`、执行陌生 `curl` 外传命令的，一律别用。
+
+### 学生友好：免费与国内直连平替
+
+- GitHub Student Developer Pack：校园邮箱认证，免费 Copilot、JetBrains 全家桶、域名和云额度
+- Trae / 通义灵码（替代 Cursor）、Kimi（替代 Perplexity）、即时设计（替代 Figma）
+
+### 容易反噬的两个工具
+
+- Overleaf / LaTeX：仅在允许提交 PDF 时用；强制官方 Word 模板时老实用 Word 样式表，LaTeX 转 Word 公式排版会崩
+- remove.bg：免费版只能导出低分辨率小图，大图抠图用本地开源工具或 PS
+
+### 部署与演示
+
+- 零成本上线：Vercel / Cloudflare Pages / EdgeOne Pages（前端静态托管）、Zeabur / 阿里云高校学生机（后端）
+- 临时演示：内网穿透 Cloudflare Tunnel / cpolar，把本地服务映射成公网链接给评委
+- 录屏备份：OBS Studio（开源无水印）
+
+### AI 编程救命习惯（补充 3 条）
+
+1. 防越聊越傻：一个模块做完、测试通过、git commit 后立刻开新对话（/clear），靠 PRD 和 DEVLOG 传上下文，不靠聊天记录
+2. 防乱改崩代码：Plan Mode 先列出改哪几个文件、每处怎么改，确认范围后再写代码
+3. 防一眼 AI 味：喂 1–2 张风格参考图，或约束「低饱和配色、无渐变、少用图标」，配合 ui-ux-pro-max-skill
+
+### 最小启动线：必选 vs 进阶
+
+- 大一首战保底 5 件套：飞书文档（写 PRD）+ 任意一个 AI IDE + Git 基础提交 + Kimi / AI 搜索 + OBS 录屏
+- 冲刺省赛/国赛进阶组合：GitHub Projects 看板 + Docker 统一环境 + 定制 Skill 沉淀 + LaTeX / Zotero 规范排版
